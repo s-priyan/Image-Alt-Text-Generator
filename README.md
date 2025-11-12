@@ -56,7 +56,7 @@ uv run alter_text_generator.py
 Create a `.env` file in the project root
 
 ### Example Output
-![Graph Structure](statics/state_graph.png)
+
 ```python
 # For a complex flowchart
 [
@@ -91,28 +91,29 @@ Final validated alt text labels are returned for use.
 ## Key Components
 
 ### Models
-- `ComplexityClassifier`: Pydantic model for complexity classification
-- `ImageInformation`: Container for multiple alt text labels
-- `SingleImageDescription`: Individual alt text label
-- `FeedBackImageComplexity`: Feedback model for complexity validation
-- `FeedBackAltText`: Feedback model for alt text validation
+- ComplexityClassifier: Pydantic model for complexity classification
+- ImageInformation: Container for multiple alt text labels
+- SingleImageDescription: Individual alt text label
+- FeedBackImageComplexity: Feedback model for complexity validation
+- FeedBackAltText: Feedback model for alt text validation
 
 ### Core Functions
-- `load_image()`: Encodes image to base64
-- `image_complexity_analyzer()`: Classifies image complexity
-- `image_complexity_optimizer()`: Validates complexity classification
-- `prompt_selector()`: Chooses appropriate prompt based on complexity
-- `alter_text_generator()`: Creates alt text labels
-- `alter_text_optimizer()`: Validates and provides feedback on alt text
+- load_image(): Encodes image to base64
+- image_complexity_analyzer(): Classifies image complexity
+- image_complexity_optimizer(): Validates complexity classification
+- prompt_selector(): Chooses appropriate prompt based on complexity
+- alter_text_generator(): Creates alt text labels
+- alter_text_optimizer(): Validates and provides feedback on alt text
 
 ### Conditional Logic
-- `image_complexity_retry_condition()`: Determines if complexity needs re-analysis
-- `alter_text_retry_condition()`: Determines if alt text needs regeneration
+- image_complexity_retry_condition(): Determines if complexity needs re-analysis
+- alter_text_retry_condition(): Determines if alt text needs regeneration
 
+```
 ## Configuration
 
 ### Adjusting Character Limits
-Modify the character ranges in `prompt_selector()`:
+Modify the character ranges in prompt_selector():
 
 ```python
 # Simple images
